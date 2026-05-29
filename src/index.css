@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Fraunces", serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  background-color: #FAF5EB;
+  color: #1F1B17;
+}
+
+/* Print utilities if needed */
+@media print {
+  .no-print { display: none !important; }
+}

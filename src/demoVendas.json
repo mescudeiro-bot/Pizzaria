@@ -1,0 +1,300 @@
+[
+  {
+    "pizzas": {
+      "p-mucarela": 1,
+      "p-portuguesa": 1
+    },
+    "bebidas": {},
+    "total": 89.0,
+    "formaPgto": "D\u00e9bito",
+    "cliente": "Maria Oliveira",
+    "telefone": "11983197857"
+  },
+  {
+    "pizzas": {
+      "p-calabresa-catupiry": 1
+    },
+    "bebidas": {},
+    "total": 48.0,
+    "formaPgto": "PIX",
+    "cliente": "Maria Oliveira",
+    "telefone": ""
+  },
+  {
+    "pizzas": {
+      "p-frango": 1,
+      "p-marguerita": 1
+    },
+    "bebidas": {
+      "b-guarana-2l": 1
+    },
+    "total": 98.0,
+    "formaPgto": "Dinheiro",
+    "cliente": "Maria Oliveira",
+    "telefone": "11947338124"
+  },
+  {
+    "pizzas": {
+      "p-mucarela": 1,
+      "p-marguerita": 1
+    },
+    "bebidas": {
+      "b-coca-lata": 1
+    },
+    "total": 83.0,
+    "formaPgto": "Cr\u00e9dito",
+    "cliente": "Maria Oliveira",
+    "telefone": ""
+  },
+  {
+    "pizzas": {
+      "p-mucarela": 2
+    },
+    "bebidas": {},
+    "total": 74.0,
+    "formaPgto": "Cr\u00e9dito",
+    "cliente": "Venda Balc\u00e3o",
+    "telefone": ""
+  },
+  {
+    "pizzas": {
+      "p-mucarela": 1
+    },
+    "bebidas": {
+      "b-coca-2l": 1
+    },
+    "total": 49.0,
+    "formaPgto": "PIX",
+    "cliente": "Ana Costa",
+    "telefone": ""
+  },
+  {
+    "pizzas": {
+      "p-portuguesa": 1
+    },
+    "bebidas": {
+      "b-coca-lata": 1
+    },
+    "total": 58.0,
+    "formaPgto": "D\u00e9bito",
+    "cliente": "Venda Balc\u00e3o",
+    "telefone": ""
+  },
+  {
+    "pizzas": {
+      "p-calabresa": 1,
+      "p-mucarela": 1
+    },
+    "bebidas": {
+      "b-agua-500": 1
+    },
+    "total": 79.0,
+    "formaPgto": "Dinheiro",
+    "cliente": "Carlos Souza",
+    "telefone": "11958966946"
+  },
+  {
+    "pizzas": {
+      "p-calabresa": 1
+    },
+    "bebidas": {},
+    "total": 38.0,
+    "formaPgto": "Cr\u00e9dito",
+    "cliente": "Venda Balc\u00e3o",
+    "telefone": "11996977837"
+  },
+  {
+    "pizzas": {
+      "p-portuguesa": 1
+    },
+    "bebidas": {},
+    "total": 52.0,
+    "formaPgto": "D\u00e9bito",
+    "cliente": "Maria Oliveira",
+    "telefone": "11946231783"
+  },
+  {
+    "pizzas": {
+      "p-portuguesa": 2,
+      "p-frango": 1
+    },
+    "bebidas": {},
+    "total": 152.0,
+    "formaPgto": "Cr\u00e9dito",
+    "cliente": "Venda Balc\u00e3o",
+    "telefone": "11917507864"
+  },
+  {
+    "pizzas": {
+      "p-mucarela": 1
+    },
+    "bebidas": {
+      "b-coca-zero-lata": 1
+    },
+    "total": 43.0,
+    "formaPgto": "Cr\u00e9dito",
+    "cliente": "Jo\u00e3o Silva",
+    "telefone": ""
+  },
+  {
+    "pizzas": {
+      "p-portuguesa": 1,
+      "p-calabresa": 1,
+      "p-marguerita": 1
+    },
+    "bebidas": {
+      "b-coca-zero-lata": 1
+    },
+    "total": 136.0,
+    "formaPgto": "Dinheiro",
+    "cliente": "Maria Oliveira",
+    "telefone": ""
+  },
+  {
+    "pizzas": {
+      "p-frango": 1
+    },
+    "bebidas": {
+      "b-guarana-2l": 1
+    },
+    "total": 58.0,
+    "formaPgto": "Dinheiro",
+    "cliente": "Venda Balc\u00e3o",
+    "telefone": ""
+  },
+  {
+    "pizzas": {
+      "p-marguerita": 1
+    },
+    "bebidas": {
+      "b-agua-500": 1
+    },
+    "total": 44.0,
+    "formaPgto": "PIX",
+    "cliente": "Venda Balc\u00e3o",
+    "telefone": ""
+  },
+  {
+    "pizzas": {
+      "p-portuguesa": 1,
+      "p-calabresa-catupiry": 1
+    },
+    "bebidas": {
+      "b-coca-zero-lata": 1
+    },
+    "total": 106.0,
+    "formaPgto": "Dinheiro",
+    "cliente": "Venda Balc\u00e3o",
+    "telefone": "11981016525"
+  },
+  {
+    "pizzas": {
+      "p-frango": 1
+    },
+    "bebidas": {
+      "b-agua-500": 1
+    },
+    "total": 52.0,
+    "formaPgto": "PIX",
+    "cliente": "Venda Balc\u00e3o",
+    "telefone": "11945812670"
+  },
+  {
+    "pizzas": {
+      "p-calabresa": 1,
+      "p-mucarela": 1
+    },
+    "bebidas": {},
+    "total": 75.0,
+    "formaPgto": "D\u00e9bito",
+    "cliente": "Ana Costa",
+    "telefone": ""
+  },
+  {
+    "pizzas": {
+      "p-portuguesa": 1,
+      "p-calabresa": 1
+    },
+    "bebidas": {
+      "b-agua-gas-500": 1,
+      "b-coca-2l": 1
+    },
+    "total": 106.5,
+    "formaPgto": "PIX",
+    "cliente": "Venda Balc\u00e3o",
+    "telefone": "11995758349"
+  },
+  {
+    "pizzas": {
+      "p-marguerita": 1
+    },
+    "bebidas": {},
+    "total": 40.0,
+    "formaPgto": "D\u00e9bito",
+    "cliente": "Venda Balc\u00e3o",
+    "telefone": "11981182864"
+  },
+  {
+    "pizzas": {
+      "p-frango": 1,
+      "p-calabresa": 1,
+      "p-calabresa-catupiry": 1
+    },
+    "bebidas": {},
+    "total": 134.0,
+    "formaPgto": "Cr\u00e9dito",
+    "cliente": "Venda Balc\u00e3o",
+    "telefone": "11942138745"
+  },
+  {
+    "pizzas": {
+      "p-frango": 1
+    },
+    "bebidas": {
+      "b-agua-500": 1,
+      "b-guarana-2l": 1
+    },
+    "total": 62.0,
+    "formaPgto": "Dinheiro",
+    "cliente": "Venda Balc\u00e3o",
+    "telefone": ""
+  },
+  {
+    "pizzas": {
+      "p-marguerita": 2
+    },
+    "bebidas": {
+      "b-coca-2l": 1
+    },
+    "total": 92.0,
+    "formaPgto": "D\u00e9bito",
+    "cliente": "Carlos Souza",
+    "telefone": "11991415657"
+  },
+  {
+    "pizzas": {
+      "p-marguerita": 1
+    },
+    "bebidas": {
+      "b-guarana-2l": 2
+    },
+    "total": 60.0,
+    "formaPgto": "D\u00e9bito",
+    "cliente": "Venda Balc\u00e3o",
+    "telefone": ""
+  },
+  {
+    "pizzas": {
+      "p-portuguesa": 1,
+      "p-calabresa": 1,
+      "p-calabresa-catupiry": 1
+    },
+    "bebidas": {
+      "b-coca-zero-lata": 1
+    },
+    "total": 144.0,
+    "formaPgto": "PIX",
+    "cliente": "Maria Oliveira",
+    "telefone": ""
+  }
+]
